@@ -1,4 +1,4 @@
-# JavaScript Calculator
+# JavaScript Calculator 🧮
 
 This is a simple calculator I built while learning JavaScript.
 
@@ -14,6 +14,10 @@ I wanted to put what I'd been learning into practice instead of just watching tu
 - HTML
 - CSS
 - JavaScript
+
+### Preview
+
+![My Calculator](calculator.jpg)
 
 ### What I learned
 While building this project, I got some hands-on practice with DOM manipulation, event listeners, handling button clicks and basic JavaScript logic.
